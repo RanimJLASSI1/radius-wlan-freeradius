@@ -1,0 +1,4 @@
+# Extrait de /etc/raddb/mods-enabled/eap
+eap {
+    default_eap_type = peap
+}

@@ -1,0 +1,3 @@
+# Extrait de /etc/raddb/mods-config/files/authorize
+# Identifiants de TEST uniquement
+alice  Cleartext-Password := "alice123"

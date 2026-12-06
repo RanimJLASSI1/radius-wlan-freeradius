@@ -1,0 +1,5 @@
+# Extrait de /etc/raddb/clients.conf : le point d'accès (hostapd) est un client RADIUS
+client localhost {
+    ipaddr = 127.0.0.1
+    secret = testing123      # identique à auth_server_shared_secret dans conf/hostapd.conf
+}

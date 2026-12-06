@@ -1,0 +1,9 @@
+# Clés privées : ne jamais publier
+*.key
+server.pem
+*.p12
+# Logs
+*.log
+# Fichiers temporaires / système
+*.swp
+.DS_Store
