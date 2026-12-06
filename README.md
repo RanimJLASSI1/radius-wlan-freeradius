@@ -34,4 +34,4 @@ La démo : 0) création du Wi-Fi virtuel, 1) serveur RADIUS, 2) point d'accès, 
 
 ## Notes
 - Les certificats de test expirent le **23 janvier 2027** : à régénérer (`/etc/raddb/certs`, `make`) après cette date.
-- Ne jamais publier `server.key` (déjà exclu par `.gitignore`).
+
